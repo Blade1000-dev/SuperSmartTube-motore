@@ -1,0 +1,3 @@
+Questa cartella va pubblicata nel repository PUBBLICO Blade1000-dev/SuperSmartTube-motore (ramo main), così com'è.
+Contiene extractor.js, manifest.json e LICENSE.txt, creati da tools/pubblica_motore.sh (o da Compila_IPA.command).
+Il codice dell'app resta privato.
